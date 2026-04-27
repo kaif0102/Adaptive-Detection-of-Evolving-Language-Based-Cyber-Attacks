@@ -1,0 +1,8 @@
+
+Dataset		Rows	       Link
+CEAS_08.csv	39,154	kaggle.com/datasets — search "CEAS 08 phishing email"
+phishing_email.csv	82,486	kaggle.com/datasets/naserabdullahalam/phishing-email-dataset
+Enron.csv	29,767	kaggle.com/datasets/wcukierski/enron-email-dataset
+email_dataset_500k.csv	50,000 (sampled)	kaggle.com/datasets/gmorinan/phishing-email-dataset-500k
+phishing_urls.csv	Variable	huggingface.co/datasets/pirocheto/phishing-url
+uci_sms_spam.csv	5,574	huggingface.co/datasets/ucirvine/sms_spam

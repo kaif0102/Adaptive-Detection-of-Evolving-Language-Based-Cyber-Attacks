@@ -1,0 +1,34 @@
+{
+    "experiment": "Adaptive Detection Experiment",
+    "feature_pipeline": "TF-IDF + 8 psych(\u00d710) + 4 attack = MAX_FEATURES+12",
+    "categories": [
+        "safe",
+        "phishing",
+        "urgency_manipulation",
+        "authority_impersonation",
+        "financial_scam",
+        "malware_suspicious_link",
+        "credential_theft"
+    ],
+    "before_adaptation": {
+        "phase": "BEFORE Adaptation",
+        "accuracy": 0.9731,
+        "precision": 0.9731,
+        "recall": 0.9731,
+        "f1_score": 0.9729
+    },
+    "after_adaptation": {
+        "phase": "AFTER Adaptation",
+        "accuracy": 0.9793,
+        "precision": 0.9793,
+        "recall": 0.9793,
+        "f1_score": 0.9792
+    },
+    "improvements": {
+        "accuracy": 0.0062,
+        "precision": 0.0062,
+        "recall": 0.0062,
+        "f1_score": 0.0063
+    },
+    "conclusion": "Model improved after adaptive retraining on T2a drift data"
+}
